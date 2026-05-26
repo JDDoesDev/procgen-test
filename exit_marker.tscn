@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://8o8rtob2hmmn"]
+
+[node name="ExitMarker" type="Marker2D"]

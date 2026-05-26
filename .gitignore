@@ -1,0 +1,24 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Import cache
+.import/
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Exports
+*.translation
+export_presets.cfg
+
+# Claude Code / OMC
+.claude/
+.omc/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

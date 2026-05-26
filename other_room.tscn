@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://or4cptj08ffk"]
+
+[ext_resource type="PackedScene" uid="uid://bftlv7i5ku4e6" path="res://sample.tscn" id="1_o13y0"]
+[ext_resource type="Script" path="res://connections.gd" id="2_bme4d"]
+
+[sub_resource type="Resource" id="Resource_xbr0r"]
+script = ExtResource("2_bme4d")
+connections = Array[Vector2]([Vector2(-1, 0), Vector2(1, 0)])
+
+[node name="OtherRoom" type="Node2D"]
+
+[node name="DefaultRoom" parent="." instance=ExtResource("1_o13y0")]
+connections = SubResource("Resource_xbr0r")
+metadata/connections = [Vector2(-1, 0), Vector2(1, 0)]

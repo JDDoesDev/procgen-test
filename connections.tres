@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="Connections" load_steps=2 format=3 uid="uid://ccx02vpe16odc"]
+
+[ext_resource type="Script" path="res://connections.gd" id="1_uiy3o"]
+
+[resource]
+script = ExtResource("1_uiy3o")
+connections = Array[Vector2]([])

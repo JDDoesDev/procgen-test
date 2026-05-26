@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://be70a42rgrquv"]
+
+[ext_resource type="PackedScene" uid="uid://bftlv7i5ku4e6" path="res://sample.tscn" id="1_8v0x8"]
+[ext_resource type="Script" path="res://connections.gd" id="2_ygl1s"]
+
+[sub_resource type="Resource" id="Resource_267bt"]
+script = ExtResource("2_ygl1s")
+connections = Array[Vector2]([Vector2(-1, 0), Vector2(1, 0), Vector2(-1, 1), Vector2(1, 1)])
+
+[node name="MainRoom" type="Node2D"]
+metadata/valid_exits = [Vector2(-1, 0)]
+
+[node name="DefaultRoom" parent="." instance=ExtResource("1_8v0x8")]
+connections = SubResource("Resource_267bt")
+metadata/connections = [Vector2(-1, 0), Vector2(1, 0), Vector2(-1, 1)]
+
+[node name="Main" parent="DefaultRoom/TerrainTileMap" index="0"]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 7, 0, 0, 0)
+
+[editable path="DefaultRoom"]

@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://kygop3qckoqx"]
+
+[ext_resource type="PackedScene" uid="uid://bftlv7i5ku4e6" path="res://sample.tscn" id="1_44got"]
+
+[node name="DefaultRoom" type="Node2D"]
+
+[node name="DefaultRoom" parent="." instance=ExtResource("1_44got")]
+metadata/connections = [Vector2(-1, 0), Vector2(1, 0)]
+
+[node name="Main" parent="DefaultRoom/TerrainTileMap" index="0"]
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 1, 0, 16, 0, 0, 0, 0, 0)
+
+[editable path="DefaultRoom"]
